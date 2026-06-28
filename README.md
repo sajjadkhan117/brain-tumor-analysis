@@ -1,4 +1,4 @@
-# Brain Tumor Analysis - FYP
+# Brain Tumor Analysis - 
 
 ## Overview
 Three notebooks for brain tumor analysis using BraTS dataset.
